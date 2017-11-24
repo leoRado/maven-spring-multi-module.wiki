@@ -1,4 +1,4 @@
-# ## ### ## # Spring boot application as maven multi-module architecture - empty skeleton
+# Spring boot application as maven multi-module architecture - empty skeleton
 
 ### This Spring boot application is a multi Maven module web application. According to my experience as a young developer, the biggest problems occur on setting up the environment. So I created a skeleton app which can have multiple maven modules. The application's configuration is annotation based. Spring components are scanned and wired.
 
